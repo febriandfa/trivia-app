@@ -1,3 +1,3 @@
 module.exports = {
-  WebsocketEndpoint: 'REPLACE_WITH_WWS_ENDPOINT'
+  WebsocketEndpoint: 'wss://jce0ehuo2b.execute-api.ap-southeast-1.amazonaws.com/Prod'
 };
